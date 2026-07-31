@@ -18,8 +18,8 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Tribbit](https://tribbit.quickup.online)** | A customizable frame and campaign platform (similar to Twibbonize) allowing users to easily generate and overlay custom profile frames. | React (Vite), Cloudflare Workers, R2, D1 |
-| **[QuickUp Cloud](https://quickup.online)** | A high-performance personal backup cloud optimized for media storage (photos/videos), leveraging serverless computing and object storage. | React (Vite), Cloudflare Workers, R2. D1, KV, QUEUES |
-| **[QuickScan](https://quickscan.blitzenv.online/)** | An automated event attendance system featuring real-time QR code scanning, deployed and utilized at Caraga State University (CCIS-LSG). | Laravel, Inertia.js, React, PostgreSQL |
+| **[Tribbit](https://tribbit.quickup.online)** | A customizable campaign and profile frame platform inspired by Twibbonize, allowing users to create, customize, and apply branded frames to profile images for campaigns and events. | React (Vite), Cloudflare Workers, R2, D1 |
+| **[QuickUp Cloud](https://quickup.online)** | A high-performance personal cloud backup platform optimized for storing and managing photos and videos, utilizing serverless infrastructure and scalable object storage. | React (Vite), Cloudflare Workers, R2, D1, KV, Queues |
+| **[Pass](https://pass.quickup.online/)** | An organization-based attendance management system featuring real-time QR code scanning for member verification and event attendance tracking. Designed for organizations to manage events, members, and attendance records through a centralized platform. Deployed and utilized by Caraga State University (CCIS-LSG). | Next.js, PostgreSQL |
 
 ---
